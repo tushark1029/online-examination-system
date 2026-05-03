@@ -1,0 +1,78 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page container */
+.page {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* Paragraphs */
+p {
+  margin-bottom: 1rem;
+  line-height: 1.5;
+  color: #555;
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(135deg, #4a90e2, #357abd);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  margin-top: 0.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #357abd, #2a5d9f);
+}
+
+/* Exam list */
+ul {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+li {
+  background: white;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* Question styling */
+h4 {
+  margin: 1rem 0 0.5rem;
+  color: #222;
+}
+
+label {
+  display: block;
+  margin: 0.3rem 0;
+  cursor: pointer;
+}
+
+/* Error messages */
+p[style*="color: red"] {
+  font-weight: bold;
+}
